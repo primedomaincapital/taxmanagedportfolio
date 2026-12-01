@@ -16,3 +16,7 @@ Swapped under the portfolio-wide image audit. Every pick personally verified by 
 - images/photo2.jpg — Pexels 2883049
 - images/photo3.jpg — Pexels 8082233
 - images/photo4.jpg — Pexels 31115983
+
+## December 1, 2026 image replacements (photo audit — Q approved)
+- photo-16256893.jpg — Pexels 16256893, Moaz Tobok — https://www.pexels.com/photo/16256893/ — chess king/queen dramatically lit on black, strategy metaphor for "The Wash Sale Trap" (article4 hero). Pexels License, Dec 1, 2026.
+- photo5.jpg — Pexels 8135119, Max Vakhtbovych — https://www.pexels.com/photo/8135119/ — white paneled office, crystal chandelier, white corner desk (gallery photo5). Pexels License, Dec 1, 2026. Old photo5.jpg duplicated photo3.jpg (same luxury office); now distinct.
